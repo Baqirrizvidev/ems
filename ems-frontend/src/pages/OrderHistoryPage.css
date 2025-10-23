@@ -1,0 +1,58 @@
+/* src/pages/OrderHistoryPage.css */
+
+.order-history-container {
+    max-width: 900px;
+    margin: 2rem auto;
+}
+
+.order-history-container h1 {
+    margin-bottom: 2rem;
+}
+
+.empty-orders {
+    text-align: center;
+    padding: 3rem;
+}
+
+.empty-orders p {
+    font-size: 1.2rem;
+    margin-bottom: 1.5rem;
+}
+
+.orders-list {
+    display: grid;
+    gap: 1.5rem;
+}
+
+.order-card {
+    display: flex;
+    background: var(--white);
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+    overflow: hidden;
+    gap: 1.5rem;
+}
+
+.order-card-image {
+    width: 200px;
+    height: 100%;
+    object-fit: cover;
+}
+
+.order-card-details {
+    padding: 1.5rem;
+}
+
+.order-card-details h2 {
+    margin: 0 0 1rem 0;
+}
+
+.order-card-details p {
+    margin: 0.5rem 0;
+    color: var(--light-text);
+}
+
+.order-card-details .status-pill {
+    margin-top: 1rem;
+    display: inline-block;
+}

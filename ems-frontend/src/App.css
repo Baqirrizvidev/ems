@@ -1,0 +1,585 @@
+/* src/App.css (add to the very top) */
+html {
+    scroll-behavior: smooth;
+}/* src/App.css */
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f7f6;
+    color: #333;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 0 2rem;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background-color: #fff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-logo {
+    text-decoration: none;
+    color: #2c3e50;
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+.navbar-links {
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+    margin: 0;
+}
+
+.navbar-links a {
+    text-decoration: none;
+    color: #2c3e50;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.navbar-links a:hover {
+    color: #3498db;
+}
+
+.navbar-links button {
+    background: none;
+    border: none;
+    color: #c0392b;
+    font-weight: 500;
+    cursor: pointer;
+    font-size: 1rem;
+    font-family: inherit;
+}
+
+/* Forms */
+.form-container {
+    max-width: 400px;
+    margin: 2rem auto;
+    padding: 2rem;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.form-container h1 {
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+.form-group {
+    margin-bottom: 1rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 1rem;
+    box-sizing: border-box;
+}
+
+.btn {
+    display: block;
+    width: 100%;
+    padding: 0.75rem;
+    border: none;
+    border-radius: 4px;
+    background-color: #3498db;
+    color: white;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #2980b9;
+}
+
+/* Product/Event Grid */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.product-card {
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    padding: 1.5rem;
+    transition: transform 0.2s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+}
+
+.product-card h3 {
+    margin-top: 0;
+}
+
+.product-card .price {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #27ae60;
+    margin-top: 1rem;
+}
+/* src/App.css (add to the end) */
+
+/* ============================ */
+/* === DASHBOARD ENHANCEMENT === */
+/* ============================ */
+
+/* --- Color & Font Variables --- */
+:root {
+    --primary-color: #3498db;
+    --secondary-color: #f1f4f6;
+    --dark-text: #2c3e50;
+    --light-text: #7f8c8d;
+    --border-color: #ecf0f1;
+    --green: #2ecc71;
+    --orange: #f39c12;
+    --red: #e74c3c;
+    --white: #ffffff;
+    --shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+}
+
+.dashboard-container {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 0 2rem;
+}
+
+/* --- Header --- */
+.dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2.5rem;
+}
+
+.dashboard-header h1 {
+    font-size: 2.5rem;
+    color: var(--dark-text);
+    margin: 0 0 0.5rem 0;
+}
+
+.dashboard-header p {
+    font-size: 1.1rem;
+    color: var(--light-text);
+    margin: 0;
+}
+
+.user-avatar {
+    width: 70px;
+    height: 70px;
+    background-color: var(--primary-color);
+    color: var(--white);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2rem;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+/* --- Stat Cards --- */
+.dashboard-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 2.5rem;
+}
+
+.stat-card {
+    background: var(--white);
+    padding: 1.5rem;
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+    text-align: center;
+}
+
+.stat-card i {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+.stat-card h4 {
+    margin: 0 0 0.5rem 0;
+    color: var(--light-text);
+    font-weight: 500;
+}
+
+.stat-card p {
+    margin: 0;
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: var(--dark-text);
+}
+
+.icon-blue { color: var(--primary-color); }
+.icon-green { color: var(--green); }
+.icon-orange { color: var(--orange); }
+
+/* --- Main Dashboard Grid --- */
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 1.5rem;
+    align-items: start;
+}
+
+@media (max-width: 900px) {
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* --- General Card Styling --- */
+.card {
+    background: var(--white);
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+}
+
+.card h3 {
+    margin-top: 0;
+    margin-bottom: 1.5rem;
+    color: var(--dark-text);
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+/* --- Recent Orders List --- */
+.recent-orders-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.recent-orders-list li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 0;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.recent-orders-list li:last-child {
+    border-bottom: none;
+}
+
+.status-pill {
+    padding: 0.25rem 0.75rem;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.status-confirmed { background-color: #eafaf1; color: var(--green); }
+.status-delivered { background-color: #eaf2f8; color: var(--primary-color); }
+.status-pending { background-color: #fef5e7; color: var(--orange); }
+
+
+/* --- Quick Actions --- */
+.quick-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.btn.btn-primary {
+    background-color: var(--primary-color);
+    color: var(--white);
+}
+
+.btn.btn-primary:hover {
+    background-color: #2980b9;
+}
+
+.btn.btn-secondary {
+    background-color: var(--secondary-color);
+    color: var(--dark-text);
+}
+
+.btn.btn-secondary:hover {
+    background-color: #e1e8ed;
+}
+
+.btn i {
+    margin-right: 0.5rem;
+}
+/* src/App.css (add to the end) */
+
+/* ============================ */
+/* ===== HOMEPAGE STYLING ===== */
+/* ============================ */
+
+/* --- Hero Section --- */
+.hero-section {
+    background: linear-gradient(rgba(44, 62, 80, 0.7), rgba(44, 62, 80, 0.7)), url('https://picsum.photos/seed/hero/1200/400');
+    background-size: cover;
+    background-position: center;
+    color: var(--white);
+    padding: 6rem 2rem;
+    text-align: center;
+    border-radius: 12px;
+    margin: -2rem -2rem 2rem -2rem; /* Pulls it out to the container edges */
+}
+
+.hero-content h1 {
+    font-size: 3.5rem;
+    font-weight: bold;
+    margin-bottom: 1rem;
+}
+
+.hero-content p {
+    font-size: 1.25rem;
+    max-width: 600px;
+    margin: 0 auto 2rem auto;
+    opacity: 0.9;
+}
+
+.btn.btn-large {
+    padding: 1rem 2rem;
+    font-size: 1.2rem;
+}
+
+/* --- Search & Filter Section --- */
+.search-section {
+    margin-bottom: 3rem;
+}
+
+.search-bar {
+    display: flex;
+    gap: 1rem;
+    background: var(--white);
+    padding: 1rem;
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+}
+
+.search-bar input,
+.search-bar select {
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 0.75rem 1rem;
+    font-size: 1rem;
+    width: 100%;
+}
+
+.search-bar input {
+    flex-grow: 3; /* Takes more space */
+}
+
+.search-bar select {
+    flex-grow: 1;
+}
+
+.search-bar .btn {
+    padding: 0.75rem 1.5rem;
+}
+
+/* --- Events Grid --- */
+.events-grid-section h2 {
+    font-size: 2rem;
+    color: var(--dark-text);
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.events-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 2rem;
+}
+/* src/App.css (add to the end) */
+
+/* ============================ */
+/* == VENDOR DASHBOARD STYLES == */
+/* ============================ */
+
+.icon-red { color: var(--red); }
+
+.vendor-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-bottom: 2.5rem;
+}
+
+.vendor-header h2 {
+    margin: 0;
+    font-size: 2rem;
+    color: var(--dark-text);
+}
+
+.vendor-actions {
+    display: flex;
+    gap: 1rem;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 2.5rem;
+}
+
+/* -- Sales Chart Styles -- */
+.sales-chart-container {
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-end; /* Aligns bars to the bottom of the container */
+    height: 250px; /* Give the container a fixed, visible height */
+    padding: 1.5rem 1rem 0 1rem;
+    border-radius: 8px;
+    background-color: #f9fafb;
+    border: 1px solid var(--border-color);
+}
+
+.chart-bar-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end; /* Pushes the bar to the bottom */
+    height: 100%;
+    gap: 0.75rem;
+}
+
+.chart-bar {
+    display: block; /* Explicitly set display property */
+    width: 35px;
+    background-color: var(--primary-color);
+    border-radius: 4px 4px 0 0;
+    transition: all 0.3s ease;
+    min-height: 2px; /* Makes sure even small values are visible */
+}
+
+.chart-bar:hover {
+    background-color: #2980b9;
+    transform: translateY(-5px);
+}
+
+.chart-bar-wrapper span {
+    font-size: 0.9rem;
+    font-weight: bold;
+    color: var(--light-text);
+    padding-bottom: 0.5rem;
+}
+
+.simple-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.simple-list li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 0;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.simple-list li:last-child {
+    border-bottom: none;
+}
+
+.list-action {
+    color: var(--primary-color);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.card.full-width-card {
+    grid-column: 1 / -1; /* Makes card span full width in a grid */
+    margin-top: 1.5rem;
+}
+
+.product-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.product-table th, .product-table td {
+    padding: 1rem;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.product-table th {
+    color: var(--light-text);
+    font-size: 0.9rem;
+    text-transform: uppercase;
+}
+
+.product-table tbody tr:hover {
+    background-color: #f9f9f9;
+}
+
+.status-pill.status-inactive {
+    background-color: #f2f4f4;
+    color: var(--light-text);
+}
+
+.status-pill.status-active {
+    background-color: #eafaf1;
+    color: var(--green);
+}
+
+.table-action {
+    background: none;
+    border: none;
+    cursor: pointer;
+    margin-right: 0.75rem;
+    font-size: 1rem;
+    text-decoration: none;
+}
+.table-action.edit { color: var(--primary-color); }
+.table-action.delete { color: var(--red); }
+
+.product-table-image {
+    width: 60px;
+    height: 40px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+/* src/App.css */
+.product-table-image-placeholder {
+    width: 60px;
+    height: 40px;
+    background-color: var(--secondary-color);
+    border-radius: 4px;
+    color: var(--light-text);
+    font-size: 0.7rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}

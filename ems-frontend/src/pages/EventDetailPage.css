@@ -1,0 +1,130 @@
+/* src/pages/EventDetailPage.css */
+
+.event-detail-page {
+    max-width: 1200px;
+    margin: 2rem auto;
+}
+
+.event-detail-image {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 2rem;
+}
+
+.event-detail-content {
+    padding: 0 1rem;
+}
+
+.event-type-pill {
+    display: inline-block;
+    background-color: var(--secondary-color);
+    color: var(--primary-color);
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin-bottom: 1rem;
+}
+
+.event-detail-content h1 {
+    font-size: 3rem;
+    color: var(--dark-text);
+    margin: 0 0 1rem 0;
+}
+
+.event-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    color: var(--light-text);
+    font-size: 1.1rem;
+    margin-bottom: 2rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 1px solid var(--border-color);
+}
+    
+.event-meta span i {
+    color: var(--primary-color);
+    margin-right: 0.5rem;
+}
+
+.event-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 2rem;
+    align-items: start;
+}
+
+@media (max-width: 900px) {
+    .event-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.event-description-section h3 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.event-description-section p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #555;
+}
+
+.event-sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.event-sidebar .card {
+    padding: 1.5rem;
+}
+
+.ticket-list, .details-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    margin-bottom: 1.5rem;
+}
+
+.ticket-list li {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.75rem 0;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.ticket-list li:last-child {
+    border-bottom: none;
+}
+
+.ticket-price {
+    font-weight: bold;
+    color: var(--dark-text);
+}
+
+.details-list li {
+    padding: 0.5rem 0;
+    line-height: 1.6;
+}
+
+.details-list li a {
+    color: var(--primary-color);
+    text-decoration: none;
+    font-weight: bold;
+    margin-left: 0.5rem;
+}
+
+.details-list li a:hover {
+    text-decoration: underline;
+}
+
+.btn-large {
+    width: 100%;
+    padding: 1rem;
+    font-size: 1.2rem;
+}
